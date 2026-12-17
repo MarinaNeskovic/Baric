@@ -171,7 +171,7 @@
         '<a class="baner-donacije" href="#/donacije">' +
           '<span class="baner-donacije__ikona" aria-hidden="true">📦</span>' +
           '<span><strong>Gde preuzeti ili ostaviti donaciju?</strong>' +
-          "<span>" + donacije.length + (donacije.length === 1 ? " mesto" : " mesta") + " · adrese, radno vreme i mapa</span></span>" +
+          "<span>" + (donacije.length ? donacije.length + (donacije.length === 1 ? " mesto" : " mesta") + " · adrese, radno vreme i mapa" : "Uskoro ćemo objaviti adrese") + "</span></span>" +
           '<span class="baner-donacije__strelica" aria-hidden="true">→</span>' +
         "</a>" +
       "</div>";
