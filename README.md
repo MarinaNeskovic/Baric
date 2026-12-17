@@ -53,6 +53,16 @@ Ne zaboravi da promeniš i datum u polju `azurirano`.
 3. Izaberi granu (`main`) i folder **/ (root)**, pa klikni **Save**.
 4. Posle par minuta adresa će biti nešto kao `https://<tvoje-ime>.github.io/<ime-repozitorijuma>/`. Taj link šalji ljudima (Viber grupe, Facebook…).
 
+## 📱 Kako ljudi instaliraju aplikaciju na telefon
+
+Ne treba Play prodavnica ni App Store. Ljudima se pošalje link, a oni ga dodaju na početni ekran:
+
+**Android (Chrome):** otvori link → meni ⋮ gore desno → **Dodaj na početni ekran** / **Instaliraj aplikaciju**.
+
+**iPhone (Safari):** otvori link u **Safari-ju** → dugme za deljenje (kvadrat sa strelicom ↑) → **Dodaj na početni ekran** (*Add to Home Screen*).
+
+Posle toga se na telefonu pojavi ikonica „Pomoć Barić“, kao kod prave aplikacije. Kad se jednom otvori, radi i bez interneta. Kad ti izmeniš brojeve, ljudi automatski dobijaju nove čim otvore aplikaciju sa internetom.
+
 ## 🧪 Kako da je probam na svom računaru
 
 Otvori fajl `index.html` duplim klikom i aplikacija radi odmah.
