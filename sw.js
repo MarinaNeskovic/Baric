@@ -1,7 +1,7 @@
 /* Omogućava rad aplikacije i bez interneta.
    Uvek prvo pokušava da preuzme najnovije podatke sa mreže,
    a ako nema interneta, prikazuje poslednju sačuvanu verziju. */
-var KES = "pomoc-baric-v2";
+var KES = "pomoc-baric-v3";
 var FAJLOVI = [
   "./", "index.html", "css/style.css", "js/app.js", "podaci.js",
   "manifest.webmanifest", "ikone/ikona.svg", "ikone/ikona-192.png", "ikone/ikona-512.png"

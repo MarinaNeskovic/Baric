@@ -1,6 +1,6 @@
-# Pomoć Barić 💛
+# Pomoć Barič 💛
 
-Jednostavna aplikacija za ljude u Bariću. Ljudi izaberu vrstu pomoći (instalacije, građevinski materijal, veterinari, hrana, smeštaj…) i odmah dobiju **brojeve telefona** ljudi koji pomažu. Mogu i da vide **gde se preuzimaju ili ostavljaju donacije**, sa dugmetom za mapu.
+Jednostavna aplikacija za ljude u Bariču. Ljudi izaberu vrstu pomoći (instalacije, građevinski materijal, veterinari, hrana, smeštaj…) i odmah dobiju **brojeve telefona** ljudi koji pomažu. Mogu i da vide **gde se preuzimaju ili ostavljaju donacije**, sa dugmetom za mapu.
 
 - Radi na telefonu i računaru. Na telefonu može da se „instalira“ kao aplikacija (*Dodaj na početni ekran*).
 - Radi i bez interneta: prikazuje poslednje učitane podatke.
@@ -21,7 +21,7 @@ Sve se menja u **jednom fajlu: `podaci.js`**. U ostale fajlove ne treba dirati.
   ime: "Jovan – veterinar",
   telefon: "064 123 4567",
   opis: "Izlazak na teren, stoka i ljubimci",
-  lokacija: "Barić",
+  lokacija: "Barič",
   radnoVreme: "0–24h",
   viber: true
 },
@@ -59,7 +59,7 @@ Ne treba Play prodavnica ni App Store. Ljudima se pošalje link, a oni ga dodaju
 
 **iPhone (Safari):** otvori link u **Safari-ju** → dugme za deljenje (kvadrat sa strelicom ↑) → **Dodaj na početni ekran** (*Add to Home Screen*).
 
-Posle toga se na telefonu pojavi ikonica „Pomoć Barić“, kao kod prave aplikacije. Kad se jednom otvori, radi i bez interneta. Kad ti izmeniš brojeve, ljudi automatski dobijaju nove čim otvore aplikaciju sa internetom.
+Posle toga se na telefonu pojavi ikonica „Pomoć Barič“, kao kod prave aplikacije. Kad se jednom otvori, radi i bez interneta. Kad ti izmeniš brojeve, ljudi automatski dobijaju nove čim otvore aplikaciju sa internetom.
 
 ## 🧪 Kako da je probam na svom računaru
 
