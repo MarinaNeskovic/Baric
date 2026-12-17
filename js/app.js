@@ -1,4 +1,4 @@
-/* Pomoć Barić – logika aplikacije.
+/* Pomoć Barič – logika aplikacije.
    Podaci se menjaju u fajlu podaci.js, ovde ne treba ništa dirati. */
 (function () {
   "use strict";

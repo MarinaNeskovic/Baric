@@ -1,7 +1,7 @@
 {
-  "name": "Pomoć Barić",
-  "short_name": "Pomoć Barić",
-  "description": "Brojevi telefona i mesta za donacije za ljude u Bariću.",
+  "name": "Pomoć Barič",
+  "short_name": "Pomoć Barič",
+  "description": "Brojevi telefona i mesta za donacije za ljude u Bariču.",
   "lang": "sr-Latn",
   "start_url": "./",
   "scope": "./",

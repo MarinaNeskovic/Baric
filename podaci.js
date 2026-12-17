@@ -16,7 +16,7 @@
           ime: "Petar – električar",
           telefon: "064 123 4567",
           opis: "Popravka struje posle poplave",
-          lokacija: "Barić",
+          lokacija: "Barič",
           radnoVreme: "Svaki dan 8–20h",
           viber: true
         },
@@ -30,8 +30,8 @@
 
       donacije: [
         {
-          naziv: "Mesna zajednica Barić",
-          adresa: "Ulica i broj, Barić",
+          naziv: "Mesna zajednica Barič",
+          adresa: "Ulica i broj, Barič",
           radnoVreme: "Svaki dan 9–18h",
           telefon: "060 123 4567",
           deli: ["Hrana", "Voda"],
