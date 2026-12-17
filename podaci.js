@@ -8,8 +8,37 @@
    - Tekst uvek ide pod navodnike: "ovako"
    - Posle svake stavke ide zarez ,
    - Ne briši vitičaste { } i uglaste [ ] zagrade
-   - Stavke sa  primer: true  su samo PRIMERI – obriši ih ili zameni
-     pravim podacima (u aplikaciji se vide sa oznakom "PRIMER").
+ 
+   KAKO SE DODAJE KONTAKT – u kategoriji umesto  kontakti: []  napiši:
+
+      kontakti: [
+        {
+          ime: "Petar – električar",
+          telefon: "064 123 4567",
+          opis: "Popravka struje posle poplave",
+          lokacija: "Barić",
+          radnoVreme: "Svaki dan 8–20h",
+          viber: true
+        },
+        {
+          ime: "Drugi kontakt",
+          telefon: "065 765 4321"
+        }
+      ]
+
+   KAKO SE DODAJE MESTO ZA DONACIJE – umesto  donacije: []  napiši:
+
+      donacije: [
+        {
+          naziv: "Mesna zajednica Barić",
+          adresa: "Ulica i broj, Barić",
+          radnoVreme: "Svaki dan 9–18h",
+          telefon: "060 123 4567",
+          deli: ["Hrana", "Voda"],
+          prima: ["Ćebad", "Sredstva za čišćenje"],
+          opis: "Ponesite ličnu kartu."
+        }
+      ]
 
    Polja koja nisu obavezna slobodno izostavi (npr. viber, radnoVreme).
    ===================================================================== */
@@ -58,24 +87,7 @@ window.PODACI = {
       opis: "Struja, voda, kanalizacija, grejanje",
       ikona: "🔧",
       boja: "#2563eb",
-      kontakti: [
-        {
-          ime: "Petar – električar",
-          telefon: "060 000 0000",
-          opis: "Popravka električnih instalacija, pregled nakon poplave",
-          lokacija: "Barić",
-          radnoVreme: "Svaki dan 8–20h",
-          viber: true,
-          primer: true
-        },
-        {
-          ime: "Vodoinstalater Marko",
-          telefon: "060 000 0001",
-          opis: "Vodovod i kanalizacija",
-          lokacija: "Barić i okolina",
-          primer: true
-        }
-      ]
+      kontakti: []
     },
     {
       id: "gradjevinski",
@@ -83,16 +95,7 @@ window.PODACI = {
       opis: "Cement, cigla, gips, alat",
       ikona: "🧱",
       boja: "#ea580c",
-      kontakti: [
-        {
-          ime: "Stovarište (primer)",
-          telefon: "011 000 0000",
-          opis: "Besplatan materijal za ugrožena domaćinstva",
-          lokacija: "Barić",
-          radnoVreme: "Pon–Sub 7–17h",
-          primer: true
-        }
-      ]
+      kontakti: []
     },
     {
       id: "majstori",
@@ -108,16 +111,7 @@ window.PODACI = {
       opis: "Pomoć za kućne ljubimce i stoku",
       ikona: "🐾",
       boja: "#16a34a",
-      kontakti: [
-        {
-          ime: "Veterinarska ambulanta (primer)",
-          telefon: "060 000 0002",
-          opis: "Dežurni veterinar, izlazak na teren",
-          radnoVreme: "0–24h",
-          viber: true,
-          primer: true
-        }
-      ]
+      kontakti: []
     },
     {
       id: "zdravlje",
@@ -180,16 +174,5 @@ window.PODACI = {
   //   mapa:   link sa Google mapa (neobavezno – ako ga nema,
   //           aplikacija sama traži adresu na mapi)
   // ---------------------------------------------------------------
-  donacije: [
-    {
-      naziv: "Mesna zajednica Barić (primer)",
-      adresa: "Barić, Obrenovac",
-      radnoVreme: "Svaki dan 9–18h",
-      telefon: "060 000 0003",
-      deli: ["Hrana", "Voda", "Higijena"],
-      prima: ["Konzervirana hrana", "Ćebad", "Sredstva za čišćenje"],
-      opis: "Ponesite ličnu kartu.",
-      primer: true
-    }
-  ]
+  donacije: []
 };

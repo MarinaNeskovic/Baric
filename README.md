@@ -40,8 +40,6 @@ Sve se menja u **jednom fajlu: `podaci.js`**. U ostale fajlove ne treba dirati.
 
 **Obaveštenja** na vrhu strane se menjaju u listi `obavestenja`. Sa `vazno: true` poruka je crvena.
 
-> ⚠️ Stavke sa `primer: true` su samo primeri sa izmišljenim brojevima. U aplikaciji imaju oznaku **PRIMER**. Obriši ih ili ih zameni pravim podacima.
-
 Ne zaboravi da promeniš i datum u polju `azurirano`.
 
 ---
