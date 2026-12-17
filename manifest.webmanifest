@@ -1,0 +1,16 @@
+{
+  "name": "Pomoć Barić",
+  "short_name": "Pomoć Barić",
+  "description": "Brojevi telefona i mesta za donacije za ljude u Bariću.",
+  "lang": "sr-Latn",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#0f3d63",
+  "icons": [
+    { "src": "ikone/ikona-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "ikone/ikona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "ikone/ikona.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
